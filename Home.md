@@ -1,5 +1,13 @@
 # Changelog
 
+## [v2.4.0](https://github.com/takke/changelog_sample1/tree/v2.4.0) (2020-05-03)
+
+[Full Changelog](https://github.com/takke/changelog_sample1/compare/v2.4.0-beta2...v2.4.0)
+
+### その他変更
+
+- PR3 [\#3](https://github.com/takke/changelog_sample1/pull/3) ([takke](https://github.com/takke))
+
 ## [v2.4.0-beta2](https://github.com/takke/changelog_sample1/tree/v2.4.0-beta2) (2020-05-03)
 
 [Full Changelog](https://github.com/takke/changelog_sample1/compare/v2.4.0-beta1...v2.4.0-beta2)
